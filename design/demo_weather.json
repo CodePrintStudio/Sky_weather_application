@@ -1,0 +1,249 @@
+{
+  "source": "illustrative offline demo (not live weather)",
+  "city": "Kuala Lumpur",
+  "country": "Malaysia",
+  "unit": "C",
+  "conditions": {
+    "sunny": {
+      "temperature": 29,
+      "feelsLike": 33,
+      "label": "Mostly sunny",
+      "high": 32,
+      "low": 24,
+      "humidity": 70,
+      "windKmh": 8,
+      "uv": 7
+    },
+    "cloudy": {
+      "temperature": 27,
+      "feelsLike": 30,
+      "label": "Cloudy",
+      "high": 30,
+      "low": 24,
+      "humidity": 82,
+      "windKmh": 10,
+      "uv": 3
+    },
+    "rain": {
+      "temperature": 25,
+      "feelsLike": 28,
+      "label": "Thunderstorms",
+      "high": 29,
+      "low": 23,
+      "humidity": 92,
+      "windKmh": 14,
+      "uv": 2
+    },
+    "night": {
+      "temperature": 24,
+      "feelsLike": 25,
+      "label": "Clear night",
+      "high": 29,
+      "low": 23,
+      "humidity": 84,
+      "windKmh": 5,
+      "uv": 0
+    }
+  },
+  "hourly": [
+    {
+      "time": "Now",
+      "temperature": 29,
+      "condition": "sunny"
+    },
+    {
+      "time": "12 PM",
+      "temperature": 30,
+      "condition": "partly"
+    },
+    {
+      "time": "1 PM",
+      "temperature": 31,
+      "condition": "cloudy"
+    },
+    {
+      "time": "2 PM",
+      "temperature": 29,
+      "condition": "rain"
+    },
+    {
+      "time": "3 PM",
+      "temperature": 27,
+      "condition": "rain"
+    }
+  ],
+  "weekly": [
+    {
+      "day": "Today",
+      "condition": "sunny",
+      "low": 24,
+      "high": 32
+    },
+    {
+      "day": "Sun",
+      "condition": "rain",
+      "low": 23,
+      "high": 29
+    },
+    {
+      "day": "Mon",
+      "condition": "cloudy",
+      "low": 24,
+      "high": 30
+    },
+    {
+      "day": "Tue",
+      "condition": "partly",
+      "low": 24,
+      "high": 31
+    },
+    {
+      "day": "Wed",
+      "condition": "rain",
+      "low": 23,
+      "high": 29
+    },
+    {
+      "day": "Thu",
+      "condition": "sunny",
+      "low": 24,
+      "high": 32
+    },
+    {
+      "day": "Fri",
+      "condition": "partly",
+      "low": 25,
+      "high": 31
+    }
+  ],
+  "hourlyByCondition": {
+    "sunny": [
+      {
+        "time": "Now",
+        "temperature": 29,
+        "condition": "sunny"
+      },
+      {
+        "time": "12 PM",
+        "temperature": 30,
+        "condition": "partly"
+      },
+      {
+        "time": "1 PM",
+        "temperature": 31,
+        "condition": "cloudy"
+      },
+      {
+        "time": "2 PM",
+        "temperature": 29,
+        "condition": "rain"
+      },
+      {
+        "time": "3 PM",
+        "temperature": 27,
+        "condition": "rain"
+      }
+    ],
+    "rain": [
+      {
+        "time": "Now",
+        "temperature": 25,
+        "condition": "rain"
+      },
+      {
+        "time": "12 PM",
+        "temperature": 26,
+        "condition": "rain"
+      },
+      {
+        "time": "1 PM",
+        "temperature": 26,
+        "condition": "cloudy"
+      },
+      {
+        "time": "2 PM",
+        "temperature": 27,
+        "condition": "cloudy"
+      },
+      {
+        "time": "3 PM",
+        "temperature": 26,
+        "condition": "partly"
+      }
+    ],
+    "cloudy": [
+      {
+        "time": "Now",
+        "temperature": 27,
+        "condition": "cloudy"
+      },
+      {
+        "time": "12 PM",
+        "temperature": 28,
+        "condition": "partly"
+      },
+      {
+        "time": "1 PM",
+        "temperature": 29,
+        "condition": "cloudy"
+      },
+      {
+        "time": "2 PM",
+        "temperature": 28,
+        "condition": "rain"
+      },
+      {
+        "time": "3 PM",
+        "temperature": 27,
+        "condition": "rain"
+      }
+    ],
+    "night": [
+      {
+        "time": "Now",
+        "temperature": 24,
+        "condition": "night"
+      },
+      {
+        "time": "12 AM",
+        "temperature": 24,
+        "condition": "night"
+      },
+      {
+        "time": "1 AM",
+        "temperature": 23,
+        "condition": "night"
+      },
+      {
+        "time": "2 AM",
+        "temperature": 23,
+        "condition": "cloudy"
+      },
+      {
+        "time": "3 AM",
+        "temperature": 23,
+        "condition": "cloudy"
+      }
+    ]
+  },
+  "savedPlaces": [
+    {
+      "city": "Singapore",
+      "country": "Singapore",
+      "temperature": 30,
+      "condition": "partly"
+    },
+    {
+      "city": "Nagercoil",
+      "country": "India",
+      "temperature": 27,
+      "condition": "sunny"
+    },
+    {
+      "city": "Dubai",
+      "country": "United Arab Emirates",
+      "temperature": 24,
+      "condition": "sunny"
+    }
+  ]
+}

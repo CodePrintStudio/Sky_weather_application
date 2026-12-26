@@ -1,0 +1,39 @@
+name: sky_weather
+description: "SKYSCAPE: a miniature 3D Kuala Lumpur weather showcase built with Flutter."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+
+  # assets/models/*.glb stay in the repo for the optional 3D enhancement but
+  # are not bundled yet (5.8 MB, no renderer verified on target devices).
+  assets:
+    - assets/images/
+    - design/demo_weather.json
+
+  fonts:
+    - family: DMSans
+      fonts:
+        - asset: assets/fonts/dm-sans/DMSans_400Regular.ttf
+        - asset: assets/fonts/dm-sans/DMSans_700Bold.ttf
+          weight: 700
+    - family: SpaceGrotesk
+      fonts:
+        - asset: assets/fonts/space-grotesk/SpaceGrotesk_400Regular.ttf
+        - asset: assets/fonts/space-grotesk/SpaceGrotesk_700Bold.ttf
+          weight: 700
